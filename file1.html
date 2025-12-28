@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <script>
+        $(document).ready(function(){
+            $("#btn1").click(function(){
+             //  alert($(this).text());
+                $("#test").hide();
+            });
+        });
+        $(document).ready(function(){
+            $("#btn2").click(function(){
+                $(".test").hide();
+            });
+        });
+
+        //ID selector
+        //$(document).ready(function(){
+            // $("button").click(function(){
+            //     $("#test").hide();
+            // });
+       // });
+
+        //Class Selector
+
+        // $(document).ready(function(){
+        //     $("button").click(function(){
+        //         $(".test").hide();
+        //     });
+        // });
+    </script>
+</head>
+<body>
+    <h2>This is a heading</h2>
+    <p id="test">This is paragraph</p>
+    <p class="test">This is another paragraph</p>
+    <button id="btn1">Button1</button>
+    <button id="btn2">Button2</button>
+</body>
+</html>

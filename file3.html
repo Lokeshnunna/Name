@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+
+    // hover 
+    //     $(document).ready(function(){
+    //         $("#p1").hover(function(){
+    //             alert("you entered p1!");
+    //         },
+    //     function(){
+    //         alert("Bye! you now leave p1!");
+    //     });
+    //  });
+
+    //focus
+     $(document).ready(function(){
+     $("input").focus(function(){
+        $(this).css("background-color","red");
+     });
+    });
+
+    //blur
+    $(document).ready(function(){
+     $("input").blur(function(){
+        $(this).css("background-color","green");
+     });
+    });
+    </script>
+</head>
+<body>
+    <p id="p1">This is a paragraph</p>
+    <input type="text">
+</body>
+</html>
